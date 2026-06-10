@@ -1,0 +1,177 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:is(.dark *));
+
+/*
+  Hidraulik vizuelni identitet (portovan na shadcn tokene).
+  Industrijska amber akcent boja, topli off-white/grafit neutralci,
+  Barlow Condensed za naslove, Inter za body. Sve boje u oklch.
+*/
+:root {
+  --radius: 0.25rem;
+
+  --background: oklch(0.985 0.006 75);
+  --foreground: oklch(0.235 0.012 60);
+  --card: oklch(1 0 0);
+  --card-foreground: oklch(0.235 0.012 60);
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.235 0.012 60);
+  --primary: oklch(0.66 0.17 48);
+  --primary-foreground: oklch(0.99 0.006 75);
+  --secondary: oklch(0.955 0.009 75);
+  --secondary-foreground: oklch(0.235 0.012 60);
+  --muted: oklch(0.955 0.009 75);
+  --muted-foreground: oklch(0.52 0.014 60);
+  --accent: oklch(0.955 0.009 75);
+  --accent-foreground: oklch(0.235 0.012 60);
+  --destructive: oklch(0.55 0.2 27);
+  --border: oklch(0.885 0.008 75);
+  --input: oklch(0.885 0.008 75);
+  --ring: oklch(0.66 0.17 48);
+
+  /* Dodatni Hidraulik tokeni */
+  --accent-strong: oklch(0.58 0.16 45);
+  --ink-strong: oklch(0.205 0.012 60);
+  --surface: oklch(0.955 0.009 75);
+  --line-strong: oklch(0.8 0.01 75);
+  --on-dark: oklch(0.96 0.006 75);
+  --on-dark-muted: oklch(0.72 0.012 70);
+}
+
+@theme inline {
+  --radius-sm: calc(var(--radius) - 2px);
+  --radius-md: var(--radius);
+  --radius-lg: calc(var(--radius) + 2px);
+  --radius-xl: calc(var(--radius) + 6px);
+
+  --font-sans: "Inter", system-ui, sans-serif;
+  --font-head: "Barlow Condensed", "Arial Narrow", sans-serif;
+  --font-mono: ui-monospace, "SF Mono", Menlo, monospace;
+
+  /* Fluid tipografija — clamp(min, preferred, max). Skalira se glatko
+     od mobilnog do desktopa bez breakpointa. */
+  --text-fluid-h1: clamp(2.25rem, 1.5rem + 3.6vw, 4.25rem); /* 36 → 68 */
+  --text-fluid-h1--line-height: 1;
+  --text-fluid-h2: clamp(1.75rem, 1.3rem + 2.2vw, 3.125rem); /* 28 → 50 */
+  --text-fluid-h2--line-height: 1.02;
+  --text-fluid-h3: clamp(1.375rem, 1.25rem + 0.6vw, 1.625rem); /* 22 → 26 */
+  --text-fluid-h3--line-height: 1.1;
+  --text-fluid-lead: clamp(1.0625rem, 1rem + 0.3vw, 1.125rem); /* 17 → 18 */
+  --text-fluid-lead--line-height: 1.6;
+  --text-fluid-body: clamp(0.9375rem, 0.9rem + 0.2vw, 1.0625rem); /* 15 → 17 */
+  --text-fluid-body--line-height: 1.6;
+  --text-fluid-sm: clamp(0.875rem, 0.85rem + 0.12vw, 0.9375rem); /* 14 → 15 */
+  --text-fluid-sm--line-height: 1.5;
+
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+
+  /* Hidraulik dodatni tokeni izloženi kao Tailwind boje */
+  --color-accent-strong: var(--accent-strong);
+  --color-ink-strong: var(--ink-strong);
+  --color-surface: var(--surface);
+  --color-line-strong: var(--line-strong);
+  --color-on-dark: var(--on-dark);
+  --color-on-dark-muted: var(--on-dark-muted);
+}
+
+@layer base {
+  * {
+    border-color: var(--border);
+    outline-color: color-mix(in oklch, var(--ring) 50%, transparent);
+  }
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    background-color: var(--background);
+    color: var(--foreground);
+    font-family: var(--font-sans);
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-head);
+    font-weight: 800;
+    line-height: 0.98;
+    text-transform: uppercase;
+  }
+}
+
+/* Proporcionalan vertikalni razmak sekcija — skalira se sa širinom ekrana
+   (56px na mobilnom → 110px na desktopu). */
+@utility section-y {
+  padding-block: clamp(3.5rem, 2.2rem + 6.4vw, 6.875rem);
+}
+
+/* Grid koji sam bira broj kolona prema dostupnom prostoru.
+   Kartice su min ~20rem široke; kolone se dodaju kako prostor raste. */
+@utility auto-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr));
+  gap: clamp(1.25rem, 0.9rem + 1.2vw, 1.75rem);
+}
+
+/* Reveal-on-scroll animacija */
+@utility reveal {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.7s ease, transform 0.7s ease;
+}
+
+.reveal.in {
+  opacity: 1;
+  transform: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+  }
+  .reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+@keyframes scrolldot {
+  0% {
+    opacity: 0;
+    transform: translate(-50%, 0);
+  }
+  30% {
+    opacity: 1;
+  }
+  60% {
+    opacity: 1;
+    transform: translate(-50%, 10px);
+  }
+  100% {
+    opacity: 0;
+    transform: translate(-50%, 12px);
+  }
+}

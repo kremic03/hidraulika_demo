@@ -1,0 +1,24 @@
+[
+  {
+    "id": "prehrana",
+    "naziv": "Prehrana i voda",
+    "opis": "NON TOXIC creva bezbedna za kontakt sa namirnicama i pitkom vodom.",
+    "stavke": [
+      { "naslov": "Alkoholna i bezalkoholna pića", "opis": "Transport i pretakanje NON TOXIC crevima." },
+      { "naslov": "Namirnice", "opis": "Prehrambeno bezbedan transport tečnosti." },
+      { "naslov": "Pitka voda", "opis": "UP creva za vodu i tehničke materije." },
+      { "naslov": "Transport tečnosti i osoke", "opis": "Usisno-potisna creva većih protoka." }
+    ]
+  },
+  {
+    "id": "tehnika",
+    "naziv": "Industrija i tehnika",
+    "opis": "Creva za vazduh, dim, hemikalije, abraziju i hidrauliku.",
+    "stavke": [
+      { "naslov": "Aspiracija i ventilacija", "opis": "Aluminijumske, poliesterske i PVC fleksi cevi." },
+      { "naslov": "Dimovodi i agresivna isparenja", "opis": "Inox fleksibilne cevi otporne na temperaturu." },
+      { "naslov": "Piljevina i prašina", "opis": "PVC i poliuretanska creva za otprašivanje." },
+      { "naslov": "Hidraulika visokog pritiska", "opis": "Hidraulična i PTFE teflonska creva." }
+    ]
+  }
+]

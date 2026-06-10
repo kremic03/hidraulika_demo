@@ -1,0 +1,272 @@
+[
+  {
+    "id": "hidraulicna-ptfe",
+    "name": "Hidraulična creva PTFE",
+    "code": "HYD-PTFE",
+    "tagline": "Hidraulična creva visokog i niskog pritiska, PTFE teflonska.",
+    "description": "Hidraulična creva visokog i niskog pritiska, uključujući PTFE (teflonska) izvedbu za agresivne medije i visoke temperature. Izrada po Vašem zahtevu — i dužina i priključaka.",
+    "category": "tehnika",
+    "specs": [
+      { "label": "Tip", "value": "Visoki / niski pritisak, PTFE" },
+      { "label": "Priključci", "value": "Čelik, inox, mesing" },
+      { "label": "Izrada", "value": "Po meri (dužina i priključci)" }
+    ],
+    "lengths": ["Po meri"],
+    "colors": [
+      { "name": "Crna", "hex": "#2a2a2a" },
+      { "name": "Inox", "hex": "#b8bcc0" }
+    ],
+    "applications": ["Hidraulika visokog pritiska", "Agresivni mediji", "Visoke temperature"],
+    "featured": true
+  },
+  {
+    "id": "industrijska-creva",
+    "name": "Industrijska creva",
+    "code": "IND-LINE",
+    "tagline": "Široki program industrijskih creva za različite medije.",
+    "description": "Program industrijskih creva za vazduh, vodu, hemikalije, goriva i druge medije. Izrada i komplet sa priključcima prema potrebama pogona.",
+    "category": "tehnika",
+    "specs": [
+      { "label": "Mediji", "value": "Vazduh, voda, hemikalije, goriva" },
+      { "label": "Priključci", "value": "Čelik, inox, mesing" },
+      { "label": "Izrada", "value": "Po meri" }
+    ],
+    "lengths": ["Po meri"],
+    "colors": [
+      { "name": "Crna", "hex": "#2a2a2a" },
+      { "name": "Crvena", "hex": "#c0392b" }
+    ],
+    "applications": ["Pneumatika", "Voda i tečnosti", "Industrijski pogoni"],
+    "featured": true
+  },
+  {
+    "id": "usisno-potisno-nontoxic",
+    "name": "Usisno-potisno crevo NON TOXIC",
+    "code": "UP-NONTOX",
+    "tagline": "Transport alkoholnih i bezalkoholnih pića i namirnica.",
+    "description": "Usisno-potisno crevo NON TOXIC, bezbedno za kontakt sa namirnicama. Namenjeno transportu alkoholnih i bezalkoholnih pića i prehrambenih tečnosti.",
+    "category": "prehrana",
+    "specs": [
+      { "label": "Tip", "value": "Usisno-potisno, NON TOXIC" },
+      { "label": "Mediji", "value": "Pića, namirnice" },
+      { "label": "Izrada", "value": "Po meri" }
+    ],
+    "lengths": ["Po meri"],
+    "colors": [
+      { "name": "Transparentno", "hex": "#e9eef1" },
+      { "name": "Žuta spirala", "hex": "#e0a52b" }
+    ],
+    "applications": ["Alkoholna i bezalkoholna pića", "Namirnice", "Punjenje i pretakanje"],
+    "featured": true
+  },
+  {
+    "id": "inox-dimovod",
+    "name": "Inox fleksibilna cev za dimovod",
+    "code": "INOX-DIM",
+    "tagline": "Sanacija dimovoda, odvod produkata sagorevanja i isparenja agresivnih hemikalija.",
+    "description": "Inox fleksibilna cev za sanaciju dimovoda, odvod produkata sagorevanja i isparenja agresivnih hemikalija. Otporna na visoke temperature i koroziju.",
+    "category": "tehnika",
+    "specs": [
+      { "label": "Materijal", "value": "Inox (nerđajući čelik)" },
+      { "label": "Namena", "value": "Dimovod, produkti sagorevanja" },
+      { "label": "Izrada", "value": "Po meri" }
+    ],
+    "lengths": ["Po meri"],
+    "colors": [{ "name": "Inox", "hex": "#b8bcc0" }],
+    "applications": ["Sanacija dimovoda", "Odvod produkata sagorevanja", "Agresivna isparenja"],
+    "featured": true
+  },
+  {
+    "id": "pvc-piljevina",
+    "name": "PVC crevo za piljevinu i prašinu",
+    "code": "PVC-DUST",
+    "tagline": "Odsisavanje piljevine i prašine u drvnoj industriji.",
+    "description": "PVC crevo za odsisavanje piljevine, strugotine i prašine. Pogodno za drvnu industriju i sisteme za otprašivanje.",
+    "category": "tehnika",
+    "specs": [
+      { "label": "Materijal", "value": "PVC sa spiralom" },
+      { "label": "Namena", "value": "Piljevina, prašina, otprašivanje" },
+      { "label": "Izrada", "value": "Po meri" }
+    ],
+    "lengths": ["Po meri"],
+    "colors": [
+      { "name": "Transparentno", "hex": "#dfe6e9" },
+      { "name": "Žuta spirala", "hex": "#e0a52b" }
+    ],
+    "applications": ["Odsisavanje piljevine", "Prašina i strugotina", "Drvna industrija"],
+    "featured": true
+  },
+  {
+    "id": "poliuretansko-zica",
+    "name": "Poliuretansko crevo sa žicom",
+    "code": "PU-WIRE",
+    "tagline": "Poliuretansko crevo ojačano žicom za usis i transport.",
+    "description": "Poliuretansko crevo ojačano čeličnom žicom, otporno na abraziju. Namenjeno usisu i transportu praškastih i zrnastih materijala.",
+    "category": "tehnika",
+    "specs": [
+      { "label": "Materijal", "value": "Poliuretan + čelična žica" },
+      { "label": "Namena", "value": "Usis i transport, abrazija" },
+      { "label": "Izrada", "value": "Po meri" }
+    ],
+    "lengths": ["Po meri"],
+    "colors": [{ "name": "Transparentno", "hex": "#e3e9ec" }],
+    "applications": ["Usis i transport", "Abrazivni materijali", "Granulati"],
+    "featured": true
+  },
+  {
+    "id": "aluminijumska-aspiracija",
+    "name": "Aluminijumska fleksibilna cev",
+    "code": "ALU-VENT",
+    "tagline": "Laka aluminijumska fleksibilna cev za aspiraciju i ventilaciju.",
+    "description": "Aluminijumska fleksibilna cev za aspiraciju i ventilaciju. Laka, savitljiva i otporna na povišene temperature.",
+    "category": "tehnika",
+    "specs": [
+      { "label": "Materijal", "value": "Aluminijum" },
+      { "label": "Namena", "value": "Aspiracija, ventilacija" },
+      { "label": "Izrada", "value": "Po meri" }
+    ],
+    "lengths": ["Po meri"],
+    "colors": [{ "name": "Aluminijum", "hex": "#c9ccd1" }],
+    "applications": ["Aspiracija", "Ventilacija", "Odvod toplog vazduha"],
+    "featured": false
+  },
+  {
+    "id": "poliestersko-ventilacija",
+    "name": "Poliestersko crevo za ventilaciju",
+    "code": "PES-VENT",
+    "tagline": "Fleksibilno poliestersko crevo za ventilaciju i aspiraciju.",
+    "description": "Poliestersko crevo za ventilaciju i aspiraciju. Lagano i fleksibilno, pogodno za sisteme dovoda i odvoda vazduha.",
+    "category": "tehnika",
+    "specs": [
+      { "label": "Materijal", "value": "Poliester" },
+      { "label": "Namena", "value": "Ventilacija, aspiracija" },
+      { "label": "Izrada", "value": "Po meri" }
+    ],
+    "lengths": ["Po meri"],
+    "colors": [{ "name": "Siva", "hex": "#9aa0a6" }],
+    "applications": ["Ventilacija", "Aspiracija", "Dovod i odvod vazduha"],
+    "featured": false
+  },
+  {
+    "id": "usisno-potisno-tecnost",
+    "name": "Usisno-potisno crevo",
+    "code": "UP-FLOW",
+    "tagline": "Transport tečnosti, vode i osoke.",
+    "description": "Usisno-potisno crevo za transport tečnosti, vode i osoke. Zadržava oblik pod vakuumom i otporno je na savijanje.",
+    "category": "tehnika",
+    "specs": [
+      { "label": "Tip", "value": "Usisno-potisno" },
+      { "label": "Mediji", "value": "Tečnosti, voda, osoka" },
+      { "label": "Izrada", "value": "Po meri" }
+    ],
+    "lengths": ["Po meri"],
+    "colors": [
+      { "name": "Transparentno", "hex": "#dfe6e9" },
+      { "name": "Žuta spirala", "hex": "#e0a52b" }
+    ],
+    "applications": ["Transport tečnosti", "Voda", "Osoka"],
+    "featured": false
+  },
+  {
+    "id": "up-prehrana",
+    "name": "UP crevo za prehranu i vodu",
+    "code": "UP-MULTI",
+    "tagline": "Prehrana, voda i tehničke materije — univerzalno crevo.",
+    "description": "UP crevo za prehrambene primene, pitku vodu i tehničke materije. Univerzalno rešenje za širok spektar medija.",
+    "category": "prehrana",
+    "specs": [
+      { "label": "Mediji", "value": "Prehrana, voda, tehničke materije" },
+      { "label": "Tip", "value": "Usisno-potisno" },
+      { "label": "Izrada", "value": "Po meri" }
+    ],
+    "lengths": ["Po meri"],
+    "colors": [{ "name": "Transparentno", "hex": "#e9eef1" }],
+    "applications": ["Prehrambene primene", "Pitka voda", "Tehničke materije"],
+    "featured": false
+  },
+  {
+    "id": "poliuretansko-glatko",
+    "name": "Poliuretansko crevo glatko",
+    "code": "PU-SMOOTH",
+    "tagline": "Glatko poliuretansko crevo, otporno na abraziju.",
+    "description": "Glatko poliuretansko crevo otporno na abraziju i habanje. Glatka unutrašnjost olakšava protok i čišćenje.",
+    "category": "tehnika",
+    "specs": [
+      { "label": "Materijal", "value": "Poliuretan" },
+      { "label": "Namena", "value": "Abrazivni mediji" },
+      { "label": "Izrada", "value": "Po meri" }
+    ],
+    "lengths": ["Po meri"],
+    "colors": [{ "name": "Transparentno", "hex": "#e3e9ec" }],
+    "applications": ["Abrazivni mediji", "Transport", "Industrija"],
+    "featured": false
+  },
+  {
+    "id": "pul-spirala",
+    "name": "PUL poliuretan žičana spirala AS",
+    "code": "PUL-AS",
+    "tagline": "Poliuretanska žičana spirala, antistatik (AS) izvedba.",
+    "description": "PUL poliuretansko crevo sa čeličnom žičanom spiralom u antistatik (AS) izvedbi. Za primene gde je potrebno odvođenje statičkog elektriciteta.",
+    "category": "tehnika",
+    "specs": [
+      { "label": "Materijal", "value": "Poliuretan + žičana spirala" },
+      { "label": "Izvedba", "value": "Antistatik (AS)" },
+      { "label": "Izrada", "value": "Po meri" }
+    ],
+    "lengths": ["Po meri"],
+    "colors": [{ "name": "Transparentno", "hex": "#dfe6e9" }],
+    "applications": ["Antistatik primene", "Usis i transport", "Granulati"],
+    "featured": false
+  },
+  {
+    "id": "pvc-fleksi",
+    "name": "PVC fleksi crevo",
+    "code": "PVC-FLEX",
+    "tagline": "Fleksibilno PVC crevo za odsisavanje.",
+    "description": "Fleksibilno PVC crevo za odsisavanje vazduha, dima i lakih materijala. Savitljivo i jednostavno za postavljanje.",
+    "category": "tehnika",
+    "specs": [
+      { "label": "Materijal", "value": "PVC" },
+      { "label": "Namena", "value": "Odsisavanje" },
+      { "label": "Izrada", "value": "Po meri" }
+    ],
+    "lengths": ["Po meri"],
+    "colors": [{ "name": "Transparentno", "hex": "#e3e9ec" }],
+    "applications": ["Odsisavanje", "Ventilacija", "Laki materijali"],
+    "featured": false
+  },
+  {
+    "id": "pes-samogasivo",
+    "name": "PES samogasivo crevo",
+    "code": "PES-FR",
+    "tagline": "Samogasivo poliestersko crevo, otporno na varnice.",
+    "description": "PES samogasivo crevo otporno na varnice i kratkotrajni plamen. Pogodno za primene sa povišenim rizikom od požara.",
+    "category": "tehnika",
+    "specs": [
+      { "label": "Materijal", "value": "Poliester, samogasiv" },
+      { "label": "Otpornost", "value": "Varnice, kratkotrajni plamen" },
+      { "label": "Izrada", "value": "Po meri" }
+    ],
+    "lengths": ["Po meri"],
+    "colors": [{ "name": "Siva", "hex": "#9aa0a6" }],
+    "applications": ["Aspiracija sa rizikom od varnica", "Ventilacija", "Zaštita od požara"],
+    "featured": false
+  },
+  {
+    "id": "inox-kompenzatori",
+    "name": "Inox veze i kompenzatori",
+    "code": "INOX-COMP",
+    "tagline": "Fleksibilne veze i kompenzatori od nerđajućeg čelika.",
+    "description": "Inox fleksibilne veze i kompenzatori za prihvat dilatacija, vibracija i pomeranja u cevovodima. Izrada od nerđajućeg čelika.",
+    "category": "tehnika",
+    "specs": [
+      { "label": "Materijal", "value": "Inox (nerđajući čelik)" },
+      { "label": "Namena", "value": "Dilatacije, vibracije" },
+      { "label": "Izrada", "value": "Po meri" }
+    ],
+    "lengths": ["Po meri"],
+    "colors": [{ "name": "Inox", "hex": "#b8bcc0" }],
+    "applications": ["Kompenzacija dilatacija", "Prigušenje vibracija", "Cevovodi"],
+    "featured": false
+  }
+]
